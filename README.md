@@ -1,31 +1,19 @@
 # Max Ratcliff
-**Applied Mathematics & Computer Engineering @ UC Santa Cruz**  
-[Portfolio](https://www.ratcliff.cc) | [LinkedIn](www.linkedin.com/in/max-ratcliff) | max@ratcliff.cc
 
----
+I study applied mathematics and computer engineering at UC Santa Cruz. I work on scientific machine learning and parallel computing.
 
-### About Me
-I am a developer and researcher passionate about applying computational mathematics, ML, and control theory to solve complex real-world problems. My experience spans foundational models for space exploration, LLM orchestration infrastructure, and neuromorphic computing.
+[Project portfolio](https://ratcliff.cc/portfolio.pdf) · [Resume](https://ratcliff.cc/resume.pdf) · [LinkedIn](https://www.linkedin.com/in/max-ratcliff/) · max@ratcliff.cc
 
-### Experience
-* **NASA Jet Propulsion Laboratory** — *Machine Learning Intern*  
-  *Building Mars foundational vision models for image captioning and autonomous onboard analysis.*
-* **AMI** — *Software Engineering Intern*  
-  *Engineered centralized LLM orchestration infrastructure using LiteLLM with custom guardrails, token validation, and rate limiting.*
-* **UCSC ARO Lab** — *SciAI Pathways Scholar & Undergraduate Researcher*  
-  *Developing deep learning models for biological control systems, wound-healing forecasting (`HealNet`), and sub-second cell microscopy pipelines.*
-* **UCSC Neuromorphic Computing** — *Undergraduate Researcher*  
-  *Investigated SNN alignment with biological latent manifolds using JEPA and Canonical Correlation Analysis.*
+## Selected projects
 
-### Skills
-* **Programming:** Python, C, C++, Fortran 90, MATLAB, Java, RISC-V
-* **Methods:** Scientific Computing, Computer Vision, Spiking Neural Networks, Control Systems, Optimization Algorithms
-* **Languages:** English (Native), German (Native)
+- **[C++ work scheduling](https://ratcliff.cc/projects/scheduling/)**. With eight threads, batched work stealing cut median runtime from 6.39 to 3.58 seconds on an uneven workload. The write-up includes all five runs per configuration.
+- **[MEDIDA for epidemics](https://github.com/Max-Ratcliff/AM170B-Medida-Epidemiology)**. I tested whether a model correction learned in one country transferred to another. Lower one-step errors did not guarantee better 14-day forecasts.
+- **[Drone routing](https://github.com/Max-Ratcliff/AM170A-Drone-Flight)**. I modeled drag, wind and hover power. Optimizing for energy saved up to 8.55% in simulation compared with optimizing for distance.
 
-### Recent Work
-| Project | Description | Tech Stack |
-| :--- | :--- | :--- |
-| **HealNet** | Multimodal wound stage classification & progression forecasting | PyTorch, ResNet |
-| **Physics Drone Routing** | Asymmetric TSP optimization modeling aerodynamic drag | Python, Scientific Computing |
-| **Efficient Chess-AI** | Hybrid Minimax + ResNet neural evaluator engine (~1647 ELO) | Python, Deep Learning |
-| **Conv VAE Weather** | Denoising & autoregressive models for weather prediction | PyTorch, VAEs |
+## Engineering experience
+
+At NASA’s Jet Propulsion Laboratory, I built a pipeline for Mars image captioning data. I corrected target names that Whisper misheard, collected mentions in transcripts and mission logs, then retrieved each target’s images. The coordinates attached to each image told the captioning model where to look.
+
+At American Megatrends, I helped engineers connect existing language model infrastructure to a LiteLLM configuration. I implemented and tested guardrails and documented how to customize them.
+
+[More projects and reports](https://ratcliff.cc/projects/)
