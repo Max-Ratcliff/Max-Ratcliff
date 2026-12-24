@@ -12,7 +12,7 @@ I study applied mathematics and computer engineering at UC Santa Cruz. I work on
 
 ## Engineering experience
 
-At NASA’s Jet Propulsion Laboratory, I built a pipeline for Mars image captioning data. I corrected target names that Whisper misheard, collected mentions in transcripts and mission logs, then retrieved each target’s images. The coordinates attached to each image told the captioning model where to look.
+At NASA’s Jet Propulsion Laboratory, I built a pipeline for Mars image captioning data. I used fuzzy matching to flag likely errors in Whisper transcripts. A language model then used a dictionary of target names to correct them. I collected mentions in transcripts and mission logs, then retrieved each target’s images. The coordinates attached to each image told the captioning model where to look.
 
 At American Megatrends, I helped engineers connect existing language model infrastructure to a LiteLLM configuration. I implemented and tested guardrails and documented how to customize them.
 
